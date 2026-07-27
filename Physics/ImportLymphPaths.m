@@ -19,7 +19,7 @@ if ~exist(PathOriginalPolyMesher, 'dir')
 	cd(PathPolymesher);
 	
 	% Download and extract the original PolyMesher code - version 1.1
-	websave(strcat(PathOriginalPolyMesher,'.zip'),'http://paulino.princeton.edu/journal_papers/2012/SMO_12_PolyMesher_matlabcode_v1.1.zip');
+	websave(strcat(PathOriginalPolyMesher,'.zip'),'https://paulino.scholar.princeton.edu/document/861');
 	unzip(strcat(PathOriginalPolyMesher,'.zip'), PathOriginalPolyMesher);
 	delete(strcat(PathOriginalPolyMesher,'.zip'));
 	
