@@ -124,12 +124,12 @@ function [Xh, Xexact] = AssemblySolutionPostProcessing(Data, femregion, neighbor
             for ii = 1:length(SolutionInfo.outputnames)
                 if length(SolutionInfo.outputsol{ii}) == femregion.nel
                     eval_idx = ie;
-                    if isfield(SolutionInfo,'tag')
+                    if isfield(SolutionInfo,'label')
                         eval_idx = eval_idx - sum(femregion.nel_phys(1:find(femregion.phys == SolutionInfo.label)-1));
                     end
                 else
                     eval_idx = index;
-                    if isfield(SolutionInfo,'tag')
+                    if isfield(SolutionInfo,'label')
                         eval_idx = eval_idx - sum(femregion.ndof_phys(1:find(femregion.phys == SolutionInfo.label)-1));
                     end
                 end
@@ -201,12 +201,12 @@ function [Xh, Xexact] = AssemblySolutionPostProcessing(Data, femregion, neighbor
                 for ii = 1:length(SolutionInfo.outputnames)
                     if length(SolutionInfo.outputsol{ii}) == femregion.nel
                         eval_idx = ie;
-                        if isfield(SolutionInfo,'tag')
+                        if isfield(SolutionInfo,'label')
                             eval_idx = eval_idx - sum(femregion.nel_phys(1:find(femregion.phys == SolutionInfo.label)-1));
                         end
                     else
                         eval_idx = index;
-                        if isfield(SolutionInfo,'tag')
+                        if isfield(SolutionInfo,'label')
                             eval_idx = eval_idx - sum(femregion.ndof_phys(1:find(femregion.phys == SolutionInfo.label)-1));
                         end                   
                     end
