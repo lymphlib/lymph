@@ -42,7 +42,7 @@ NB. If you have a Windows system, when generating the keys by `ssh-keygen` you m
     where `HOMEPATH` is the full path to your home directory (e.g. `c/Users/yourusername`). See [here](https://stackoverflow.com/questions/20226147/where-does-github-for-windows-keep-its-ssh-key) for further info.
 1. From the root directory ``OUTER_REPO`` of your code (in a clean state, i.e. with no pending modifications to be committed), add **lymph** as a submodule, by
     ```bash
-    $ git submodule add git@bitbucket.org:lymph/lymph.git
+    $ git submodule add git@ssh.bitbucket.org:lymph/lymph.git
     ```
     This will create a sub-directory ``lymph`` and a file ``.gitmodules``.
 2. Commit the creation of the abovementioned sub-directory and file:
